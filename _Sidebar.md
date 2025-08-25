@@ -5,7 +5,7 @@ Pet-KI [[ENG|ENG-Pet-KI]] [[GER|GER-Pet-KI]]
 * External Behavior [[ENG|ENG-External-Behavior]] [[GER|GER-External-Behavior]]
 * Effectdistribution / PetBeacon [[ENG|ENG-Pet-Effectdistribution]] [[GER|GER-Pet-Effectdistribution]]
 
-Skills [[ENG|ENG]] [[GER|GER]]
+Skills [[ENG|ENG-Skills]] [[GER|GER-Skills]]
 * Level & EXP [[ENG|ENG]] [[GER|GER]]
 
 Pet-Inventory [[ENG|ENG-Pet-Inventory]] [[GER|GER-Pet-Inventory]]<br>

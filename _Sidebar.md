@@ -6,7 +6,7 @@ Pet-KI [[ENG|ENG-Pet-KI]] [[GER|GER-Pet-KI]]
 * Effectdistribution / PetBeacon [[ENG|ENG-Pet-Effectdistribution]] [[GER|GER-Pet-Effectdistribution]]
 
 Skills [[ENG|ENG-Skills]] [[GER|GER-Skills]]
-* Level & EXP [[ENG|ENG]] [[GER|GER]]
+* Level & EXP [[ENG|ENG-Level-and-Exp]] [[GER|GER-Level-and-Exp]]
 
 Pet-Inventory [[ENG|ENG-Pet-Inventory]] [[GER|GER-Pet-Inventory]]<br>
 Commands [[ENG|ENG-Commands]] [[GER|GER-Commands]]

@@ -1,6 +1,6 @@
 Home [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
 Entity as Pets [[ENG|ENG-Entitys-as-Pets]] [[GER|GER-Entitys-as-Pets]]<br>
-Pet-KI [[ENG|ENG]] [[GER|GER]]
+Pet-KI [[ENG|ENG-Pet-KI]] [[GER|GER-Pet-KI]]
 * Intern Behavior [[ENG|ENG]] [[GER|GER]]
 * External Behavior [[ENG|ENG]] [[GER|GER]]
 * Effectdistribution / PetBeacon [[ENG|ENG]] [[GER|GER]]

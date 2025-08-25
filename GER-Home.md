@@ -1,0 +1,4 @@
+YourPet ist ein Haustier (Pet) PaperSpigot Plugin, welche die Mobs von Minecraft als Pets anbietet.
+Es ermöglicht dem ServerAdmin Pets durch einen Shop diese an die Spieler zu verkaufen oder durch ein Befehl, welcher Konsolenfähig ist, an die Spieler zu vergeben (Echtgeld Shop).
+
+Pets haben durch die Limitation von Minecraft bestimmte Ki-Ziele und Verhaltensweisen. Bspw. können LandEntitys nur gut an Land laufen. Im Wasser sind sie extrem langsam. WasserEntitys können auf dem Land Schaden erhalten (Config ausstellbar) sowie können sie auf dem Land NICHT navigieren. Sie springen nur unkontrolliert umher. Amphibische Entitys interressiert beides nicht, sind happy auf Land und im Wasser. Dagegen sind fliegende Entitys aufzuteilen. Die meisten nutzen einen Schwebeflug, während einige den tatsächlichen Flug mit Aufsteigen, Flug und Landen nutzten.

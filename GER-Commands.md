@@ -1,4 +1,4 @@
-\# Befehle
+# Befehle
 
 | Befehl | Beschreibung | AdminBefehl |
 | --- | --- | --- |

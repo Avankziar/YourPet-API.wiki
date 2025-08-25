@@ -3,7 +3,7 @@ Entity as Pets [[ENG|ENG-Entitys-as-Pets]] [[GER|GER-Entitys-as-Pets]]<br>
 Pet-KI [[ENG|ENG-Pet-KI]] [[GER|GER-Pet-KI]]
 * Intern Behavior [[ENG|ENG]] [[GER|GER]]
 * External Behavior [[ENG|ENG]] [[GER|GER]]
-* Effectdistribution / PetBeacon [[ENG|ENG]] [[GER|GER]]
+* Effectdistribution / PetBeacon [[ENG|ENG-Pet-Effectdistribution]] [[GER|GER-Pet-Effectdistribution]]
 
 Skills [[ENG|ENG]] [[GER|GER]]
 * Level & EXP [[ENG|ENG]] [[GER|GER]]

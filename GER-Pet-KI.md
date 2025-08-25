@@ -1,0 +1,17 @@
+# KI der Pets
+
+Unter der KI versteht man alle Dinge, die das Pet mit einer Priorität tut. Bspw. einer der Grundlegenden Dinge ist es, dem Eigentümer zu folgen.
+
+Folgende KI-Ziele haben alle Pets als Standart unterteil für die Pet Arten(Umso höher die Prioritätzahl umso höher die Priorität):
+
+<table><thead><tr><th>KI-Ziel</th><th width="105">Priorität</th><th>Beschreibung</th><th width="110" data-type="checkbox">Landpets</th><th data-type="checkbox">Aquatische Pets</th><th width="162" data-type="checkbox">Amphibische Pets</th><th data-type="checkbox">Fliegende Pets</th></tr></thead><tbody><tr><td>AttackGoal</td><td>788</td><td>Sobald ein Angriffsziel ausgewählt wird, sorgt dieses Ziel dafür, dass es  dann per Nahkampf oder Fernkampf .</td><td>true</td><td>true</td><td>true</td><td>true</td></tr><tr><td>DefendYourselfGoal</td><td>799</td><td>Falls das Pet angegriffen wird, wird der Angreifer als Ziel anviesiert.</td><td>true</td><td>true</td><td>true</td><td>true</td></tr><tr><td>FollowOwnerGoal</td><td>500</td><td>Folge dem Eigentümer mit einer bestimmten Min und max Distanz</td><td>true</td><td>false</td><td>true</td><td>false</td></tr><tr><td>FloatGoal</td><td>999</td><td>Auf der Wasseroberflache hochspringen (Um nicht zu ertrinken)</td><td>true</td><td>false</td><td>false</td><td>true</td></tr><tr><td>HoverFlyToOwnerGoal</td><td>500</td><td>Folge dem Eigentümer in einem Schwebeflug. Fliegende Pets haben dies oder den FlyToOhwnerGoal</td><td>false</td><td>false</td><td>false</td><td>true</td></tr><tr><td>FlyToOwnerGoal</td><td>500</td><td>Folge dem Eigentümer in einem Flug. Mit Aufsteigen, Flug und Landen. Fliegende Pets haben entweder dies oder HoverFlyToOwnerGoal.</td><td>false</td><td>false</td><td>false</td><td>true</td></tr><tr><td>SwimToOwner</td><td>500</td><td>Folge dem Eigentümer im Wasser.</td><td>false</td><td>true</td><td>false</td><td>false</td></tr></tbody></table>
+
+Folgende KI-Ziele sind durch [Skils](../skills/) zu erhalten:
+
+|               KI-Ziel               | Prioritöt |                                                                       Beschreibung                                                                       |
+| :---------------------------------: | :-------: | :------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| SearchAndPickUpItemsOnTheGroundGoal |    599    |                          Lässt das Pet fallengelassene Items in der näheren Umgebung suchen, finden, hinlaufen und aufsammeln.                           |
+|            AggressorGoal            |    759    | In einem bestimmten Radius um den Eigentümer herum werden alle Mobs, friedlich wie feindlich, alle anderen Pets und deren Eigentümer als Ziel markieren. |
+|            GladiatorGoal            |    790    |                      Das Pet wird in einem Bestimmten Radius um den Eigentümer herum andere Spieler und deren Pets als Ziel nehmen.                      |
+|        DuelWithOtherPetsGoal        |    779    |                              Das Pet wird in einem bestimmten Radius um den Eigentümer herum andere Pets als Ziel markieren.                             |
+|            DefendAreaGoal           |    769    |                         Das Pet wird in einem bestimmten Radius um den Eigentümer herum alle feindlichen Mobs als Ziel markieren.                        |

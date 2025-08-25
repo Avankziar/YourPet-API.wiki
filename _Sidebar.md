@@ -8,5 +8,5 @@ Pet-KI [[ENG|ENG]] [[GER|GER]]
 Skills [[ENG|ENG]] [[GER|GER]]
 * Level & EXP [[ENG|ENG]] [[GER|GER]]
 
-Pet-Inventory [[ENG|ENG]] [[GER|GER]]<br>
+Pet-Inventory [[ENG|ENG-Pet-Inventory]] [[GER|GER-Pet-Inventory]]<br>
 Commands [[ENG|ENG-Commands]] [[GER|GER-Commands]]

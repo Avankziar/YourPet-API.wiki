@@ -9,4 +9,4 @@ Skills [[ENG|ENG]] [[GER|GER]]
 * Level & EXP [[ENG|ENG]] [[GER|GER]]
 
 Pet-Inventory [[ENG|ENG]] [[GER|GER]]<br>
-Commands [[ENG|ENG]] [[GER|GER]]
+Commands [[ENG|ENG-Commands]] [[GER|GER-Commands]]

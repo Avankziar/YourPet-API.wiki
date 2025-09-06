@@ -3,6 +3,7 @@
 | Befehl | Beschreibung | AdminBefehl |
 | --- | --- | --- |
 | /yourpet \[Seitennummer\] | Infoseite für alle Befehle. | false |
+| /petinfo | Öffnet InteraktGui des Pets | false |
 | /petselect | Öffnet Gui der eigenen Pets um sich ein Pet auszuwählen und spawnt dies. | false |
 | /petcall | Ruft das ausgewählte Pet und spawnt dies. | false |
 | /petsendaway | Sendet das Pet, welches draußen ist, wieder weg. | false |
